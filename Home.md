@@ -19,3 +19,7 @@ railway run rake db:migrate
 ```
 railway run rake db:seed
 ```
+
+# Cloud Function アクセス
+
+https://console.cloud.google.com/functions/details/us-central1/meigen-recomment?env=gen1&project=eighth-ridge-348103
