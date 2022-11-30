@@ -23,3 +23,6 @@ railway run rake db:seed
 # Cloud Function アクセス
 
 https://console.cloud.google.com/functions/details/us-central1/meigen-recomment?env=gen1&project=eighth-ridge-348103
+
+# Cloud Storage にアクセス
+https://console.cloud.google.com/storage/browser/gcf-sources-1048067232771-us-central1;tab=objects?project=eighth-ridge-348103&prefix=&forceOnObjectsSortingFiltering=false
