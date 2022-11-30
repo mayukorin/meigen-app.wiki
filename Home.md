@@ -26,3 +26,6 @@ https://console.cloud.google.com/functions/details/us-central1/meigen-recomment?
 
 # Cloud Storage にアクセス
 https://console.cloud.google.com/storage/browser/gcf-sources-1048067232771-us-central1;tab=objects?project=eighth-ridge-348103&prefix=&forceOnObjectsSortingFiltering=false
+
+# Google Colab にアクセス
+https://drive.google.com/drive/u/0/folders/1PavJ1N8e-el9LrRCMc9iyeQDN_KTKJ4C
